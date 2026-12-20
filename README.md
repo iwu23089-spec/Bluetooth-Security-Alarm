@@ -50,7 +50,7 @@ The purpose of this project is to create a Bluetooth security alarm system that 
 
 ## Physical Prototype
 
-![Physical Prototype](prototype.jpg)
+![Physical Prototype](prototype.png)
 
 ## Wiring Diagram
 
